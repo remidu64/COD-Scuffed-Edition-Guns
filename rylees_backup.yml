@@ -305,7 +305,7 @@ CHROMATICHIVEMIND:
     bullet
       
   Damage:
-    Base_Damage: 9
+    Base_Damage: 7
     Armor_Damage: 1
     Mechanics:
     - CustomSound{sound=misc.hitmarker, volume=1}

@@ -6655,7 +6655,7 @@ M13:
     Projectiles_Per_Shot: 1
     Projectile_Speed: 140.0
     Spread:
-      Base_Spread: 0.15
+      Base_Spread: 0.18
     Mechanics:
     - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
     - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
@@ -6673,7 +6673,7 @@ M13:
     bullet
       
   Damage:
-    Base_Damage: 8
+    Base_Damage: 6
     Armor_Damage: 1
     Mechanics:
     - CustomSound{sound=misc.hitmarker, volume=1}
@@ -6743,7 +6743,7 @@ SPLENDOR:
     Projectiles_Per_Shot: 1
     Projectile_Speed: 140.0
     Spread:
-      Base_Spread: 0.1
+      Base_Spread: 0.14
     Mechanics:
     - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
     - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
@@ -6761,7 +6761,7 @@ SPLENDOR:
     bullet
       
   Damage:
-    Base_Damage: 10
+    Base_Damage: 8
     Armor_Damage: 1
     Mechanics:
     - CustomSound{sound=misc.hitmarker, volume=1}
