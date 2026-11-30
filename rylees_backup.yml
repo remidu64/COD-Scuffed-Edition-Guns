@@ -24970,3 +24970,1743 @@ GREENHOUSEGRASSES:
        Maximum_Distance: 3
        Sounds:
        - CustomSound{sound=misc.zip, volume=1, noise=0.1}
+
+
+
+PHANTOMFENRIR:
+  Info:
+    Weapon_Info_Display:
+      Action_Bar:
+        Message: <gold>Kilo 141 'Phantom Fenrir' «<ammo_left>/50»<reload>
+    Weapon_Item:
+      Name: <gold>Kilo 141 'Phantom Fenrir'
+      Type: IRON_HORSE_ARMOR
+      Custom_Model_Data: 1
+      Lore:
+      - <gold>Assault Rifle
+    Weapon_Get_Mechanics:
+    - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
+    Cancel:
+      Drop_Item: true
+
+  Trail:
+    Distance_Between_Particles: 1.0
+    Hide_Trail_For: 0.5
+    Particle_Chooser: LOOP
+    Particles:
+      -  "Particle{particle=DUST_COLOR_TRANSITION, color=#FFFF00, fadeColor=#FF0000, repeatAmount=1, repeatInterval=1, alwaysShow=true, size=0.15, count=1}"
+      
+  Shoot:
+    Trigger:
+      Main_Hand: right_click
+    Projectiles_Per_Shot: 1
+    Projectile_Speed: 172.0
+    Spread:
+      Base_Spread: 0.17
+    Mechanics:
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Leap{speed=-0.083} @Source{offset=~0 0 1}
+    Fully_Automatic_Shots_Per_Second: 14.0
+    Offsets:
+      Vive:
+        Right_Hand: ~0.0 0.1 0.225
+        Left_Hand: ~0.0 0.1 0.225
+      Right_Hand: ~0 0 0
+      Left_Hand: ~0 0 0
+    
+  Projectile:
+    bullet
+      
+  Damage:
+    Base_Damage: 7
+    Armor_Damage: 1
+    Mechanics:
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - Command{command=eco give <source_name> 1, console=true}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=1} @Target{}
+    
+  Reload:
+    Trigger:
+      Main_Hand: drop_item
+    Magazine_Size: 50
+    Reload_Duration: 53
+    Start_Mechanics:
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=10}
+    - Sound{sound=block.wooden_door.open, volume=1, pitch=2, delayBeforePlay=20}
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=31}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=0.5, delayBeforePlay=41}
+    - Sound{sound=block.wooden_door.close, volume=1, pitch=2, delayBeforePlay=52}
+
+  Show_Time:
+    Reload:
+      Action_Bar: "<gray>Reloading <ammo_left>/50 <bar> <time><gray>s"
+      Action_Bar_Cancelled: "<red>Reload Cancelled"
+      Bar:
+        Left_Color: "<gold>"
+        Right_Color: "<gray>"
+        Left_Symbol: "|"
+        Symbol_Amount: 25
+
+  Cosmetics:
+     Third_Person_Pose:
+       Default: BOW
+       Reload: BLOCK
+     Bullet_Zip:
+       Maximum_Distance: 3
+       Sounds:
+       - CustomSound{sound=misc.zip, volume=1, noise=0.1}
+
+
+
+AETERNUM:
+  Info:
+    Weapon_Info_Display:
+      Action_Bar:
+        Message: <gold>AN-94 'Aeternum' «<ammo_left>/40»<reload>
+    Weapon_Item:
+      Name: <gold>AN-94 'Aeternum'
+      Type: IRON_HORSE_ARMOR
+      Lore:
+      - <gold>Assault Rifle
+      Custom_Model_Data: 1
+    Weapon_Get_Mechanics:
+    - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
+    Cancel:
+      Drop_Item: true
+
+  Trail:
+    Distance_Between_Particles: 1
+    Hide_Trail_For: 0.5
+    Particle_Chooser: LOOP
+    Particles:
+      -  "Particle{particle=DUST_COLOR_TRANSITION, color=#FFFF00, fadeColor=#FF0000, repeatAmount=1, repeatInterval=1, alwaysShow=true, size=0.25, count=1}"
+      
+  Shoot:
+    Trigger:
+      Main_Hand: right_click
+    Delay_Between_Shots: 4
+    Projectiles_Per_Shot: 1
+    Projectile_Speed: 180.0
+    Spread:
+      Base_Spread: 0.4
+    Mechanics:
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Leap{speed=-0.03} @Source{offset=~0 0 1}
+    Burst:
+      Shots_Per_Burst: 2
+      Ticks_Between_Each_Shot: 1
+    Offsets:
+      Vive:
+        Right_Hand: ~0.0 0.1 0.225
+        Left_Hand: ~0.0 0.1 0.225
+      Right_Hand: ~0 0 0
+      Left_Hand: ~0 0 0
+    
+  Projectile:
+    an94bullet
+      
+  Damage:
+    Base_Damage: 7
+    Armor_Damage: 1
+    Mechanics:
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - Command{command=eco give <source_name> 1, console=true}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=1} @Target{}
+    
+  Reload:
+    Trigger:
+      Main_Hand: drop_item
+    Magazine_Size: 40
+    Reload_Duration: 35
+    Start_Mechanics:
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=7}
+    - Sound{sound=block.wooden_door.open, volume=1, pitch=2, delayBeforePlay=14}
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=20}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=0.5, delayBeforePlay=27}
+    - Sound{sound=block.wooden_door.close, volume=1, pitch=2, delayBeforePlay=34}
+
+  Cosmetics:
+     Third_Person_Pose:
+       Default: BOW
+       Reload: BLOCK
+     Bullet_Zip:
+       Maximum_Distance: 3
+       Sounds:
+       - CustomSound{sound=misc.zip, volume=1, noise=0.1}
+
+  Show_Time:
+    Reload:
+      Action_Bar: "<gray>Reloading <ammo_left>/40 <bar> <time><gray>s"
+      Action_Bar_Cancelled: "<red>Reload Cancelled"
+      Bar:
+        Left_Color: "<gold>"
+        Right_Color: "<gray>"
+        Left_Symbol: "|"
+        Symbol_Amount: 25
+
+
+
+M50REISING:
+  Info:
+    Weapon_Info_Display:
+      Action_Bar:
+        Message: <gold>M50 Reising «<ammo_left>/20»<reload>
+    Weapon_Item:
+      Name: <gold>M50 Reising
+      Type: IRON_HORSE_ARMOR
+      Lore:
+      - <gold>SMG
+      Custom_Model_Data: 4
+    Weapon_Get_Mechanics:
+    - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
+    Cancel:
+      Drop_Item: true
+
+  Trail:
+    Distance_Between_Particles: 1.0
+    Hide_Trail_For: 0.5
+    Particle_Chooser: LOOP
+    Particles:
+      -  "Particle{particle=DUST_COLOR_TRANSITION, color=#FFFF00, fadeColor=#FF0000, repeatAmount=1, repeatInterval=1, alwaysShow=true, size=0.15, count=1}"
+      
+  Shoot:
+    Trigger:
+      Main_Hand: right_click
+    Projectiles_Per_Shot: 1
+    Projectile_Speed: 120
+    Spread:
+      Base_Spread: 0.37
+    Mechanics:
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Leap{speed=-0.095} @Source{offset=~0 0 1}
+    Fully_Automatic_Shots_Per_Second: 9.0
+    Offsets:
+      Vive:
+        Right_Hand: ~0.0 0.105 0.275
+        Left_Hand: ~0.0 0.105 0.275
+      Right_Hand: ~0 0 0
+      Left_Hand: ~0 0 0
+    
+  Projectile:
+    bullet
+      
+  Damage:
+    Base_Damage: 5
+    Armor_Damage: 1
+    Mechanics:
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - Command{command=eco give <source_name> 1, console=true}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=1} @Target{}
+    
+  Reload:
+    Trigger:
+      Main_Hand: drop_item
+    Magazine_Size: 20
+    Reload_Duration: 50
+    Start_Mechanics:
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=9}
+    - Sound{sound=block.wooden_door.open, volume=1, pitch=2, delayBeforePlay=19}
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=29}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=0.5, delayBeforePlay=39}
+    - Sound{sound=block.wooden_door.close, volume=1, pitch=2, delayBeforePlay=49}
+
+  Show_Time:
+    Reload:
+      Action_Bar: "<gray>Reloading <ammo_left>/20 <bar> <time><gray>s"
+      Action_Bar_Cancelled: "<red>Reload Cancelled"
+      Bar:
+        Left_Color: "<gold>"
+        Right_Color: "<gray>"
+        Left_Symbol: "|"
+        Symbol_Amount: 25
+
+  Cosmetics:
+     Third_Person_Pose:
+       Default: BOW
+       Reload: BLOCK
+     Bullet_Zip:
+       Maximum_Distance: 3
+       Sounds:
+       - CustomSound{sound=misc.zip, volume=1, noise=0.1}
+
+
+
+STONER63:
+  Info:
+    Weapon_Info_Display:
+      Action_Bar:
+        Message: <gold>Stoner 63 «<ammo_left>/75»<reload>
+    Weapon_Item:
+      Name: <gold>Stoner 63
+      Type: IRON_HORSE_ARMOR
+      Lore:
+      - <gold>LMG
+      Custom_Model_Data: 8
+    Weapon_Get_Mechanics:
+    - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
+    Cancel:
+      Drop_Item: true
+
+  Trail:
+    Distance_Between_Particles: 1.0
+    Hide_Trail_For: 0.5
+    Particle_Chooser: LOOP
+    Particles:
+      -  "Particle{particle=DUST_COLOR_TRANSITION, color=#FFFF00, fadeColor=#FF0000, repeatAmount=1, repeatInterval=1, alwaysShow=true, size=0.15, count=1}"
+      
+  Shoot:
+    Trigger:
+      Main_Hand: right_click
+    Projectiles_Per_Shot: 1
+    Projectile_Speed: 170.0
+    Spread:
+      Base_Spread: 0.88
+    Mechanics:
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Leap{speed=-0.13} @Source{offset=~0 0 1}
+    Fully_Automatic_Shots_Per_Second: 12
+    Offsets:
+      Vive:
+        Right_Hand: ~0.0 0.115 0.4
+        Left_Hand: ~0.0 0.115 0.4
+      Right_Hand: ~0 0 0
+      Left_Hand: ~0 0 0
+    
+  Projectile:
+    bullet
+      
+  Damage:
+    Base_Damage: 6
+    Armor_Damage: 1
+    Mechanics:
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - Command{command=eco give <source_name> 1, console=true}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=1} @Target{}
+    
+  Reload:
+    Trigger:
+      Main_Hand: drop_item
+    Magazine_Size: 75
+    Reload_Duration: 110
+    Start_Mechanics:
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=21}
+    - Sound{sound=block.wooden_door.open, volume=1, pitch=2, delayBeforePlay=43}
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=65}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=0.5, delayBeforePlay=87}
+    - Sound{sound=block.wooden_door.close, volume=1, pitch=2, delayBeforePlay=109}
+
+  Show_Time:
+    Reload:
+      Action_Bar: "<gray>Reloading <ammo_left>/75 <bar> <time><gray>s"
+      Action_Bar_Cancelled: "<red>Reload Cancelled"
+      Bar:
+        Left_Color: "<gold>"
+        Right_Color: "<gray>"
+        Left_Symbol: "|"
+        Symbol_Amount: 25
+
+  Cosmetics:
+     Third_Person_Pose:
+       Default: BOW
+       Reload: BLOCK
+     Bullet_Zip:
+       Maximum_Distance: 3
+       Sounds:
+       - CustomSound{sound=misc.zip, volume=1, noise=0.1}
+
+
+
+COP357:
+  Info:
+    Weapon_Info_Display:
+      Action_Bar:
+        Message: <gold>COP .357 «<ammo_left>/4»<reload>
+    Weapon_Item:
+      Name: <gold>COP .357
+      Type: IRON_HORSE_ARMOR
+      Lore:
+      - <gold>Pistol
+      Custom_Model_Data: 6
+    Weapon_Get_Mechanics:
+    - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
+    Cancel:
+      Drop_Item: true
+
+  Trail:
+    Distance_Between_Particles: 1.0
+    Hide_Trail_For: 0.5
+    Particle_Chooser: LOOP
+    Particles:
+      -  "Particle{particle=DUST_COLOR_TRANSITION, color=#FFFF00, fadeColor=#FF0000, repeatAmount=1, repeatInterval=1, alwaysShow=true, size=0.15, count=1}"
+      
+  Shoot:
+    Trigger:
+      Main_Hand: right_click
+    Delay_Between_Shots: 10
+    Projectiles_Per_Shot: 1
+    Projectile_Speed: 120
+    Spread:
+      Base_Spread: 0.22
+    Mechanics:
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=1}
+    - Leap{speed=-0.16} @Source{offset=~0 0 1}
+    Offsets:
+      Vive:
+        Right_Hand: ~0.0 0.11 0.18
+        Left_Hand: ~0.0 0.11 0.18
+      Right_Hand: ~0 0 0
+      Left_Hand: ~0 0 0
+    
+  Projectile:
+    bullet
+      
+  Damage:
+    Base_Damage: 12
+    Armor_Damage: 1
+    Head:
+      Bonus_Damage: 14
+      Mechanics:
+      - CustomSound{sound=misc.cs_hit, volume=1}
+    Mechanics:
+    - Command{command=eco give <source_name> 1, console=true}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=1} @Target{}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    
+  Reload:
+    Trigger:
+      Main_Hand: drop_item
+    Magazine_Size: 4
+    Ammo_Per_Reload: 1
+    Reload_Duration: 15
+    Start_Mechanics:
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=2}
+    Finish_Mechanics:
+    - Sound{sound=block.wooden_door.open, volume=1, pitch=2}
+
+  Show_Time:
+    Reload:
+      Action_Bar: "<gray>Reloading <ammo_left>/4 <bar> <time><gray>s"
+      Action_Bar_Cancelled: "<red>Reload Cancelled"
+      Bar:
+        Left_Color: "<gold>"
+        Right_Color: "<gray>"
+        Left_Symbol: "|"
+        Symbol_Amount: 25
+
+  Cosmetics:
+     Third_Person_Pose:
+       Default: BOW
+       Reload: BLOCK
+     Bullet_Zip:
+       Maximum_Distance: 3
+       Sounds:
+       - CustomSound{sound=misc.zip, volume=1, noise=0.1}
+
+
+
+KISMET:
+  Info:
+    Weapon_Info_Display:
+      Action_Bar:
+        Message: <gold>SKS 'Kismet' «<ammo_left>/20»<reload>
+    Weapon_Item:
+      Name: <gold>SKS 'Kismet'
+      Type: IRON_HORSE_ARMOR
+      Lore:
+      - <gold>Marksman Rifle
+      Custom_Model_Data: 13
+    Weapon_Get_Mechanics:
+    - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
+    Cancel:
+      Drop_Item: true
+      
+  Shoot:
+    Trigger:
+      Main_Hand: right_click
+    Projectiles_Per_Shot: 1
+    Projectile_Speed: 473
+    Delay_Between_Shots: 4
+    Mechanics:
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=1}
+    - Sound{sound=entity.generic.explode, volume=1, pitch=2}
+    - Sound{sound=entity.ghast.shoot, volume=1, pitch=1}
+    - Leap{speed=-0.119} @Source{offset=~0 0 1}
+    Offsets:
+      Vive:
+        Right_Hand: ~0 0.08 0.45
+        Left_Hand: ~0 0.08 0.45
+      Right_Hand: ~0 0 0
+      Left_Hand: ~0 0 0
+    
+  Trail:
+    Distance_Between_Particles: 1.0
+    Particle_Chooser: LOOP
+    Particles:
+      -  "Particle{particle=DUST_COLOR_TRANSITION, color=#FFFF00, fadeColor=#FF0000, repeatAmount=1, repeatInterval=1, alwaysShow=true, size=0.3, noise=0.02 0.02 0.02, count=2}"
+    
+  Projectile:
+    Projectile_Settings:
+      Type: INVISIBLE
+      Gravity: 25
+      Maximum_Travel_Distance: 200
+      Size: 0.3
+      
+  Damage:
+    Base_Damage: 14
+    Armor_Damage: 1
+    Head:
+      Bonus_Damage: 29
+      Mechanics:
+      - CustomSound{sound=misc.tf2_die, volume=1}
+      - Firework{effects=[{shape=STAR, color=RED, trail=TRUE, flicker=TRUE, Fade_Color=RED}]} @Target{}
+    Mechanics:
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - Command{command=eco give <source_name> 1, console=true}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=1} @Target{}
+    
+  Reload:
+    Trigger:
+      Main_Hand: drop_item
+    Magazine_Size: 20
+    Reload_Duration: 62
+    Start_Mechanics:
+    - Sound{sound=block.note_block.hat, volume=1, pitch=1,delayBeforePlay=6}
+    - Sound{sound=block.note_block.hat, volume=1, pitch=0.5, delayBeforePlay=13}
+    - Sound{sound=block.piston.contract, volume=1, pitch=2, delayBeforePlay=20}
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=27}
+    - Sound{sound=block.wooden_door.open, volume=1, pitch=2, delayBeforePlay=33}
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=40}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=0.5, delayBeforePlay=47}
+    - Sound{sound=block.wooden_door.close, volume=1, pitch=2, delayBeforePlay=54}
+    - Sound{sound=block.piston.extend, volume=1, pitch=2, delayBeforePlay=61}
+
+  Show_Time:
+    Reload:
+      Action_Bar: "<gray>Reloading <ammo_left>/20 <bar> <time><gray>s"
+      Action_Bar_Cancelled: "<red>Reload Cancelled"
+      Bar:
+        Left_Color: "<gold>"
+        Right_Color: "<gray>"
+        Left_Symbol: "|"
+        Symbol_Amount: 25
+
+  Cosmetics:
+     Third_Person_Pose:
+       Default: BOW
+       Reload: BLOCK
+     Bullet_Zip:
+       Maximum_Distance: 3
+       Sounds:
+       - CustomSound{sound=misc.zip, volume=1, noise=0.1}
+
+
+
+FURY13:
+  Info:
+    Weapon_Info_Display:
+      Action_Bar:
+        Message: <gold>Fury-13 'Uber' Norepinephrine
+    Weapon_Item:
+      Name: <gold>Fury-13 'Uber' Norepinephrine
+      Type: BREEZE_ROD
+      Custom_Model_Data: 1
+      Max_Stack_Size: 1
+      Lore:
+      - <gold>Consumable
+    Weapon_Get_Mechanics:
+    - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
+    Cancel:
+      Drop_Item: true
+    
+  Shoot:
+    Trigger:
+      Main_Hand: right_click
+    Projectiles_Per_Shot: 1
+    Projectile_Speed: 1
+    Consume_Item_On_Shoot: true
+    Mechanics:
+    - Sound{sound=block.beacon.power_select, volume=1, pitch=1}
+    - Potion{potion=SPEED, level=4, time=900, particles=HIDE} @Source{}
+    - Potion{potion=JUMP_BOOST, level=3, time=900, particles=HIDE} @Source{}
+    - Potion{potion=HEALTH_BOOST, level=19, time=900, particles=HIDE} @Source{}
+    - Damage{damage=200, ignoreArmor=true, chance=50%, delayBeforePlay=901} @Source{}
+  Damage:
+    Base_Damage: 0
+    Armor_Damage: 1
+
+
+
+DEATHMACHINE:
+  Info:
+    Weapon_Info_Display:
+      Action_Bar:
+        Message: <gold>6.8 TVCM Death Machine «<ammo_left>/200»<reload>
+    Weapon_Item:
+      Name: <gold>6.8 TVCM Death Machine
+      Type: IRON_HORSE_ARMOR
+      Lore:
+      - <gold>Wonder Weapon
+      Custom_Model_Data: 8
+    Weapon_Get_Mechanics:
+    - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
+    Cancel:
+      Drop_Item: true
+
+  Trail:
+    Distance_Between_Particles: 1.0
+    Hide_Trail_For: 0.5
+    Particle_Chooser: LOOP
+    Particles:
+      -  "Particle{particle=DUST_COLOR_TRANSITION, color=#FFFF00, fadeColor=#FF0000, repeatAmount=1, repeatInterval=1, alwaysShow=true, size=0.15, count=1}"
+      
+  Shoot:
+    Trigger:
+      Main_Hand: right_click
+    Projectiles_Per_Shot: 1
+    Projectile_Speed: 600
+    Spread:
+      Base_Spread: 2
+    Mechanics:
+    - Sound{sound=entity.iron_golem.hurt, volume=0.2, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=0.2, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=0.2, pitch=2}
+    - Leap{speed=-0.08} @Source{offset=~0 0 1}
+    Fully_Automatic_Shots_Per_Second: 20
+    Offsets:
+      Vive:
+        Right_Hand: ~0.0 0.115 0.4
+        Left_Hand: ~0.0 0.115 0.4
+      Right_Hand: ~0 0 0
+      Left_Hand: ~0 0 0
+    
+  Projectile:
+    bullet
+      
+  Damage:
+    Base_Damage: 6
+    Armor_Damage: 1
+    Head:
+      Bonus_Damage: 2
+      Mechanics:
+      - CustomSound{sound=misc.cs_hit, volume=1}
+    Mechanics:
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - Command{command=eco give <source_name> 1, console=true}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=1} @Target{}
+    
+  Reload:
+    Trigger:
+      Main_Hand: drop_item
+    Magazine_Size: 200
+    Reload_Duration: 160
+    Start_Mechanics:
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=31}
+    - Sound{sound=block.wooden_door.open, volume=1, pitch=2, delayBeforePlay=63}
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=95}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=0.5, delayBeforePlay=127}
+    - Sound{sound=block.wooden_door.close, volume=1, pitch=2, delayBeforePlay=159}
+
+  Show_Time:
+    Reload:
+      Action_Bar: "<gray>Reloading <ammo_left>/200 <bar> <time><gray>s"
+      Action_Bar_Cancelled: "<red>Reload Cancelled"
+      Bar:
+        Left_Color: "<gold>"
+        Right_Color: "<gray>"
+        Left_Symbol: "|"
+        Symbol_Amount: 25
+
+  Cosmetics:
+     Third_Person_Pose:
+       Default: BOW
+       Reload: BLOCK
+     Bullet_Zip:
+       Maximum_Distance: 3
+       Sounds:
+       - CustomSound{sound=misc.zip, volume=1, noise=0.1}
+
+
+
+PURIFIER:
+  Info:
+    Weapon_Info_Display:
+      Action_Bar:
+        Message: <gold>Purifier «<ammo_left>/48»<reload>
+    Weapon_Item:
+      Name: <gold>Purifier
+      Type: IRON_HORSE_ARMOR
+      Lore:
+      - <gold>Wonder Weapon
+      Custom_Model_Data: 4
+    Weapon_Get_Mechanics:
+    - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
+    Cancel:
+      Drop_Item: true
+
+  Trail:
+    Distance_Between_Particles: 1.0
+    Hide_Trail_For: 0
+    Particle_Chooser: LOOP
+    Particles:
+      -  "Particle{particle=DUST_COLOR_TRANSITION, color=#FFFF00, fadeColor=#FF0000, repeatAmount=1, repeatInterval=1, alwaysShow=true, size=0.3, noise=0.02 0.02 0.02, count=2}"
+      
+  Shoot:
+    Spread:
+      Base_Spread: 5
+    Trigger:
+      Main_Hand: right_click
+    Projectiles_Per_Shot: 15
+    Projectile_Speed: 60
+    Mechanics:
+    - Sound{sound=entity.blaze.shoot, volume=2, pitch=1}
+    - Leap{speed=-0.0} @Source{offset=~0 0 1}
+    Fully_Automatic_Shots_Per_Second: 5.0
+    Offsets:
+      Vive:
+        Right_Hand: ~0.0 0.1 0.375
+        Left_Hand: ~0.0 0.1 0.375
+      Right_Hand: ~0 0 0
+      Left_Hand: ~0 0 0
+    
+  Projectile:
+    purifierbullet
+      
+  Damage:
+    Base_Damage: 4
+    Armor_Damage: 1
+    Fire_Ticks: 80
+    Mechanics:
+    - Command{command=eco give <source_name> 1, console=true}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=1} @Target{}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    
+  Reload:
+    Trigger:
+      Main_Hand: drop_item
+    Magazine_Size: 48
+    Ammo_Per_Reload: 1
+    Reload_Duration: 4
+    Finish_Mechanics:
+    - Sound{sound=block.chain.hit, volume=1, pitch=2, delayBeforePlay=1}
+
+  Cosmetics:
+     Third_Person_Pose:
+       Default: BOW
+       Reload: BLOCK
+
+  Show_Time:
+    Reload:
+      Action_Bar: "<gray>Reloading <ammo_left>/48 <bar> <time><gray>s"
+      Action_Bar_Cancelled: "<red>Reload Cancelled"
+      Bar:
+        Left_Color: "<gold>"
+        Right_Color: "<gray>"
+        Left_Symbol: "|"
+        Symbol_Amount: 25
+
+
+
+BINARYSTARS:
+  Info:
+    Weapon_Info_Display:
+      Action_Bar:
+        Message: <gold>.50 GS 'Binary Stars' «<ammo_left>/7»<reload>
+    Weapon_Item:
+      Name: <gold>.50 GS 'Binary Stars'
+      Type: IRON_HORSE_ARMOR
+      Lore:
+      - <gold>Pistol
+      Custom_Model_Data: 6
+    Weapon_Get_Mechanics:
+    - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
+    Cancel:
+      Drop_Item: true
+
+  Trail:
+    Distance_Between_Particles: 1.0
+    Hide_Trail_For: 0.5
+    Particle_Chooser: LOOP
+    Particles:
+      -  "Particle{particle=DUST_COLOR_TRANSITION, color=#FFFF00, fadeColor=#FF0000, repeatAmount=1, repeatInterval=1, alwaysShow=true, size=0.15, count=1}"
+      
+  Shoot:
+    Trigger:
+      Main_Hand: right_click
+    Delay_Between_Shots: 10
+    Projectiles_Per_Shot: 1
+    Projectile_Speed: 215
+    Spread:
+      Base_Spread: 0.39
+    Mechanics:
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=0.5}
+    - Leap{speed=-0.16} @Source{offset=~0 0 1}
+    Offsets:
+      Vive:
+        Right_Hand: ~0.0 0.11 0.18
+        Left_Hand: ~0.0 0.11 0.18
+      Right_Hand: ~0 0 0
+      Left_Hand: ~0 0 0
+
+  Projectile:
+    bullet
+      
+  Damage:
+    Base_Damage: 16
+    Armor_Damage: 1
+    Mechanics:
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - Command{command=eco give <source_name> 1, console=true}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=1} @Target{}
+    - Damage{damage=4, ignoreArmor=true, delayBeforePlay=40} @Target{}
+    - Damage{damage=4, ignoreArmor=true, delayBeforePlay=80} @Target{}
+    - Damage{damage=4, ignoreArmor=true, delayBeforePlay=120} @Target{}
+    
+  Reload:
+    Trigger:
+      Main_Hand: drop_item
+    Magazine_Size: 7
+    Reload_Duration: 25
+    Start_Mechanics:
+    - Sound{sound=block.wooden_door.open, volume=1, pitch=2, delayBeforePlay=6}
+    - Sound{sound=block.wooden_door.open, volume=1, pitch=2, delayBeforePlay=12}
+    - Sound{sound=block.wooden_door.close, volume=1, pitch=2, delayBeforePlay=18}
+    - Sound{sound=block.wooden_door.close, volume=1, pitch=2, delayBeforePlay=24}
+
+  Show_Time:
+    Reload:
+      Action_Bar: "<gray>Reloading <ammo_left>/7 <bar> <time><gray>s"
+      Action_Bar_Cancelled: "<red>Reload Cancelled"
+      Bar:
+        Left_Color: "<gold>"
+        Right_Color: "<gray>"
+        Left_Symbol: "|"
+        Symbol_Amount: 25
+
+  Cosmetics:
+     Third_Person_Pose:
+       Default: BOW
+       Reload: BLOCK
+     Bullet_Zip:
+       Maximum_Distance: 3
+       Sounds:
+       - CustomSound{sound=misc.zip, volume=1, noise=0.1}
+
+
+
+V308:
+  Info:
+    Weapon_Info_Display:
+      Action_Bar:
+        Message: <gold>V308 «<ammo_left>/50»<reload>
+    Weapon_Item:
+      Name: <gold>V308
+      Type: IRON_HORSE_ARMOR
+      Lore:
+      - <gold>Assault Rifle
+      Custom_Model_Data: 1
+    Weapon_Get_Mechanics:
+    - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
+    Cancel:
+      Drop_Item: true
+
+  Trail:
+    Distance_Between_Particles: 1.0
+    Hide_Trail_For: 0.5
+    Particle_Chooser: LOOP
+    Particles:
+      -  "Particle{particle=DUST_COLOR_TRANSITION, color=#FFFF00, fadeColor=#FF0000, repeatAmount=1, repeatInterval=1, alwaysShow=true, size=0.15, count=1}"
+      
+  Shoot:
+    Spread:
+      Base_Spread: 0.375
+    Trigger:
+      Main_Hand: right_click
+    Projectiles_Per_Shot: 1
+    Projectile_Speed: 160
+    Mechanics:
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Leap{speed=-0.14} @Source{offset=~0 0 1}
+    Fully_Automatic_Shots_Per_Second: 12
+    Offsets:
+      Vive:
+        Right_Hand: ~0.0 0.105 0.275
+        Left_Hand: ~0.0 0.105 0.275
+      Right_Hand: ~0 0 0
+      Left_Hand: ~0 0 0
+    
+  Projectile:
+    bullet
+      
+  Damage:
+    Base_Damage: 5
+    Armor_Damage: 1
+    Mechanics:
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - Command{command=eco give <source_name> 1, console=true}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=1} @Target{}
+    
+  Reload:
+    Trigger:
+      Main_Hand: drop_item
+    Magazine_Size: 50
+    Reload_Duration: 65
+    Start_Mechanics:
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=12}
+    - Sound{sound=block.wooden_door.open, volume=1, pitch=2, delayBeforePlay=25}
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=38}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=0.5, delayBeforePlay=51}
+    - Sound{sound=block.wooden_door.close, volume=1, pitch=2, delayBeforePlay=64}
+
+  Show_Time:
+    Reload:
+      Action_Bar: "<gray>Reloading <ammo_left>/50 <bar> <time><gray>s"
+      Action_Bar_Cancelled: "<red>Reload Cancelled"
+      Bar:
+        Left_Color: "<gold>"
+        Right_Color: "<gray>"
+        Left_Symbol: "|"
+        Symbol_Amount: 25
+
+  Cosmetics:
+     Third_Person_Pose:
+       Default: BOW
+       Reload: BLOCK
+     Bullet_Zip:
+       Maximum_Distance: 3
+       Sounds:
+       - CustomSound{sound=misc.zip, volume=1, noise=0.1}
+
+
+
+ARGUS:
+  Info:
+    Weapon_Info_Display:
+      Action_Bar:
+        Message: <gold>Argus <firearm_state> «<ammo_left>/10»<reload>
+    Weapon_Item:
+      Name: <gold>Argus
+      Type: IRON_HORSE_ARMOR
+      Lore:
+      - <gold>Shotgun
+      Custom_Model_Data: 9
+    Weapon_Get_Mechanics:
+    - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
+    Cancel:
+      Drop_Item: true
+
+  Trail:
+    Distance_Between_Particles: 1.0
+    Hide_Trail_For: 0.5
+    Particle_Chooser: LOOP
+    Particles:
+      -  "Particle{particle=DUST_COLOR_TRANSITION, color=#FFFF00, fadeColor=#FF0000, repeatAmount=1, repeatInterval=1, alwaysShow=true, size=0.3, noise=0.02 0.02 0.02, count=2}"
+      
+  Shoot:
+    Trigger:
+      Main_Hand: right_click
+    Projectiles_Per_Shot: 8
+    Projectile_Speed: 140
+    Spread:
+      Base_Spread: 1.65
+    Mechanics:
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=1}
+    - Sound{sound=entity.generic.explode, volume=1, pitch=2}
+    - Sound{sound=entity.ghast.shoot, volume=1, pitch=1}
+    - Leap{speed=-0.07} @Source{offset=~0 0 1}
+    Offsets:
+      Vive:
+        Right_Hand: ~0.0 0.085 0.45
+        Left_Hand: ~0.0 0.085 0.45
+      Right_Hand: ~0 0 0
+      Left_Hand: ~0 0 0
+    
+  Projectile:
+    bullet
+      
+  Damage:
+    Base_Damage: 5
+    Armor_Damage: 1
+    Mechanics:
+    - Command{command=eco give <source_name> 1, console=true}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=1} @Target{}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    
+  Reload:
+    Trigger:
+      Main_Hand: drop_item
+    Magazine_Size: 10
+    Reload_Duration: 56
+    Start_Mechanics:
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=11}
+    - Sound{sound=block.wooden_door.open, volume=1, pitch=2, delayBeforePlay=22}
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=33}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=0.5, delayBeforePlay=44}
+    - Sound{sound=block.wooden_door.close, volume=1, pitch=2, delayBeforePlay=55}
+
+  Show_Time:
+    Reload:
+      Action_Bar: "<gray>Reloading <ammo_left>/10 <bar> <time><gray>s"
+      Action_Bar_Cancelled: "<red>Reload Cancelled"
+      Bar:
+        Left_Color: "<gold>"
+        Right_Color: "<gray>"
+        Left_Symbol: "|"
+        Symbol_Amount: 25
+
+  Firearm_Action:
+    Type: lever
+    Open:
+      Time: 9
+      Mechanics:
+      - Sound{sound=block.note_block.hat, volume=1, pitch=0.5}
+      - Sound{sound=block.piston.contract, volume=1, pitch=2, delayBeforePlay=2}
+    Close:
+      Time: 10
+      Mechanics:
+      - Sound{sound=block.piston.extend, volume=1, pitch=2, delayBeforePlay=4}
+
+  Cosmetics:
+     Third_Person_Pose:
+       Default: BOW
+       Reload: BLOCK
+     Bullet_Zip:
+       Maximum_Distance: 3
+       Sounds:
+       - CustomSound{sound=misc.zip, volume=1, noise=0.1}
+
+
+
+LINEWINDER:
+  Info:
+    Weapon_Info_Display:
+      Action_Bar:
+        Message: <gold>Argus 'Linewinder' <firearm_state> «<ammo_left>/10»<reload>
+    Weapon_Item:
+      Name: <gold>Argus 'Linewinder'
+      Type: IRON_HORSE_ARMOR
+      Lore:
+      - <gold>Shotgun
+      Custom_Model_Data: 9
+    Weapon_Get_Mechanics:
+    - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
+    Cancel:
+      Drop_Item: true
+
+  Trail:
+    Distance_Between_Particles: 1.0
+    Hide_Trail_For: 0.5
+    Particle_Chooser: LOOP
+    Particles:
+      -  "Particle{particle=DUST_COLOR_TRANSITION, color=#FFFF00, fadeColor=#FF0000, repeatAmount=1, repeatInterval=1, alwaysShow=true, size=0.3, noise=0.02 0.02 0.02, count=2}"
+      
+  Shoot:
+    Trigger:
+      Main_Hand: right_click
+    Projectiles_Per_Shot: 10
+    Projectile_Speed: 119
+    Spread:
+      Base_Spread: 1.76
+    Mechanics:
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=1}
+    - Sound{sound=entity.generic.explode, volume=1, pitch=2}
+    - Sound{sound=entity.ghast.shoot, volume=1, pitch=1}
+    - Leap{speed=-0.074} @Source{offset=~0 0 1}
+    Offsets:
+      Vive:
+        Right_Hand: ~0.0 0.085 0.45
+        Left_Hand: ~0.0 0.085 0.45
+      Right_Hand: ~0 0 0
+      Left_Hand: ~0 0 0
+    
+  Projectile:
+    bullet
+      
+  Damage:
+    Base_Damage: 5
+    Armor_Damage: 1
+    Mechanics:
+    - Command{command=eco give <source_name> 1, console=true}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=1} @Target{}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    
+  Reload:
+    Trigger:
+      Main_Hand: drop_item
+    Magazine_Size: 10
+    Reload_Duration: 45
+    Start_Mechanics:
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=8}
+    - Sound{sound=block.wooden_door.open, volume=1, pitch=2, delayBeforePlay=17}
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=26}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=0.5, delayBeforePlay=35}
+    - Sound{sound=block.wooden_door.close, volume=1, pitch=2, delayBeforePlay=44}
+
+  Show_Time:
+    Reload:
+      Action_Bar: "<gray>Reloading <ammo_left>/10 <bar> <time><gray>s"
+      Action_Bar_Cancelled: "<red>Reload Cancelled"
+      Bar:
+        Left_Color: "<gold>"
+        Right_Color: "<gray>"
+        Left_Symbol: "|"
+        Symbol_Amount: 25
+
+  Firearm_Action:
+    Type: lever
+    Open:
+      Time: 9
+      Mechanics:
+      - Sound{sound=block.note_block.hat, volume=1, pitch=0.5}
+      - Sound{sound=block.piston.contract, volume=1, pitch=2, delayBeforePlay=2}
+    Close:
+      Time: 10
+      Mechanics:
+      - Sound{sound=block.piston.extend, volume=1, pitch=2, delayBeforePlay=4}
+
+  Cosmetics:
+     Third_Person_Pose:
+       Default: BOW
+       Reload: BLOCK
+     Bullet_Zip:
+       Maximum_Distance: 3
+       Sounds:
+       - CustomSound{sound=misc.zip, volume=1, noise=0.1}
+
+
+
+OCHRENEXUS:
+  Info:
+    Weapon_Info_Display:
+      Action_Bar:
+        Message: <gold>SO-14 'Ochre Nexus' <firearm_state> «<ammo_left>/50»<reload>
+    Weapon_Item:
+      Name: <gold>SO-14 'Ochre Nexus'
+      Type: IRON_HORSE_ARMOR
+      Lore:
+      - <gold>Marksman Rifle
+      Custom_Model_Data: 13
+    Weapon_Get_Mechanics:
+    - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
+    Cancel:
+      Drop_Item: true
+
+  Trail:
+    Distance_Between_Particles: 1.0
+    Hide_Trail_For: 0.5
+    Particle_Chooser: LOOP
+    Particles:
+      -  "Particle{particle=DUST_COLOR_TRANSITION, color=#FFFF00, fadeColor=#FF0000, repeatAmount=1, repeatInterval=1, alwaysShow=true, size=0.15, count=1}"
+
+  Shoot:
+    Trigger:
+      Main_Hand: right_click
+    Delay_Between_Shots: 7
+    Projectiles_Per_Shot: 1
+    Projectile_Speed: 455
+    Mechanics:
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=1}
+    - Sound{sound=entity.generic.explode, volume=1, pitch=2}
+    - Sound{sound=entity.ghast.shoot, volume=1, pitch=1}
+    - Leap{speed=-0.09} @Source{offset=~0 0 1}
+    Offsets:
+      Vive:
+        Right_Hand: ~0 0.08 0.45
+        Left_Hand: ~0 0.08 0.45
+      Right_Hand: ~0 0 0
+      Left_Hand: ~0 0 0
+
+  Projectile:
+    Projectile_Settings:
+      Type: INVISIBLE
+      Gravity: 25
+      Maximum_Travel_Distance: 200
+      Size: 0.3
+
+  Damage:
+    Base_Damage: 9
+    Armor_Damage: 1
+    Mechanics:
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - Command{command=eco give <source_name> 1, console=true}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=1} @Target{}
+
+  Reload:
+    Trigger:
+      Main_Hand: drop_item
+    Magazine_Size: 50
+    Reload_Duration: 59
+    Start_Mechanics:
+    - Sound{sound=block.note_block.hat, volume=1, pitch=1, delayBeforePlay=6}
+    - Sound{sound=block.note_block.hat, volume=1, pitch=0.5, delayBeforePlay=12}
+    - Sound{sound=block.piston.contract, volume=1, pitch=2, delayBeforePlay=19}
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=25}
+    - Sound{sound=block.wooden_door.open, volume=1, pitch=2, delayBeforePlay=32}
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=38}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=0.5, delayBeforePlay=45}
+    - Sound{sound=block.wooden_door.close, volume=1, pitch=2, delayBeforePlay=51}
+    - Sound{sound=block.piston.extend, volume=1, pitch=2, delayBeforePlay=58}
+
+  Show_Time:
+    Reload:
+      Action_Bar: "<gray>Reloading <ammo_left>/50 <bar> <time><gray>s"
+      Action_Bar_Cancelled: "<red>Reload Cancelled"
+      Bar:
+        Left_Color: "<gold>"
+        Right_Color: "<gray>"
+        Left_Symbol: "|"
+        Symbol_Amount: 25
+
+  Cosmetics:
+     Third_Person_Pose:
+       Default: BOW
+       Reload: BLOCK
+     Bullet_Zip:
+       Maximum_Distance: 3
+       Sounds:
+       - CustomSound{sound=misc.zip, volume=1, noise=0.1}
+
+
+
+CAVIMCARIBE:
+  Info:
+    Weapon_Info_Display:
+      Action_Bar:
+        Message: <gold>CAVIM Caribe «<ammo_left>/30»<reload>
+    Weapon_Item:
+      Name: <gold>CAVIM Caribe
+      Type: IRON_HORSE_ARMOR
+      Lore:
+      - <gold>SMG
+      Custom_Model_Data: 4
+    Weapon_Get_Mechanics:
+    - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
+    Cancel:
+      Drop_Item: true
+
+  Trail:
+    Distance_Between_Particles: 1.0
+    Hide_Trail_For: 0.5
+    Particle_Chooser: LOOP
+    Particles:
+      -  "Particle{particle=DUST_COLOR_TRANSITION, color=#FFFF00, fadeColor=#FF0000, repeatAmount=1, repeatInterval=1, alwaysShow=true, size=0.15, count=1}"
+
+  Shoot:
+    Spread:
+      Base_Spread: 0.5
+    Trigger:
+      Main_Hand: right_click
+    Projectiles_Per_Shot: 1
+    Projectile_Speed: 110
+    Mechanics:
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
+    - Leap{speed=-0.1} @Source{offset=~0 0 1}
+    Fully_Automatic_Shots_Per_Second: 20
+    Offsets:
+      Vive:
+        Right_Hand: ~0.0 0.105 0.275
+        Left_Hand: ~0.0 0.105 0.275
+      Right_Hand: ~0 0 0
+      Left_Hand: ~0 0 0
+    
+  Projectile:
+    bullet
+      
+  Damage:
+    Base_Damage: 3
+    Armor_Damage: 1
+    Mechanics:
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - Command{command=eco give <source_name> 1, console=true}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=1} @Target{}
+    
+  Reload:
+    Trigger:
+      Main_Hand: drop_item
+    Magazine_Size: 30
+    Reload_Duration: 45
+    Start_Mechanics:
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=8}
+    - Sound{sound=block.wooden_door.open, volume=1, pitch=2, delayBeforePlay=17}
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=26}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=0.5, delayBeforePlay=35}
+    - Sound{sound=block.wooden_door.close, volume=1, pitch=2, delayBeforePlay=44}
+
+  Show_Time:
+    Reload:
+      Action_Bar: "<gray>Reloading <ammo_left>/30 <bar> <time><gray>s"
+      Action_Bar_Cancelled: "<red>Reload Cancelled"
+      Bar:
+        Left_Color: "<gold>"
+        Right_Color: "<gray>"
+        Left_Symbol: "|"
+        Symbol_Amount: 25
+
+  Cosmetics:
+     Third_Person_Pose:
+       Default: BOW
+       Reload: BLOCK
+     Bullet_Zip:
+       Maximum_Distance: 3
+       Sounds:
+       - CustomSound{sound=misc.zip, volume=1, noise=0.1}
+
+
+
+CAMSTATX911:
+  Info:
+    Weapon_Info_Display:
+      Action_Bar:
+        Message: <gold>Cam-Stat X911 «<ammo_left>/15»<reload>
+    Weapon_Item:
+      Name: <gold>Cam-Stat X911
+      Type: IRON_HORSE_ARMOR
+      Lore:
+      - <gold>SMG
+      Custom_Model_Data: 4
+    Weapon_Get_Mechanics:
+    - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
+    Cancel:
+      Drop_Item: true
+
+  Trail:
+    Distance_Between_Particles: 1.0
+    Hide_Trail_For: 0.5
+    Particle_Chooser: LOOP
+    Particles:
+      -  "Particle{particle=DUST_COLOR_TRANSITION, color=#FFFF00, fadeColor=#FF0000, repeatAmount=1, repeatInterval=1, alwaysShow=true, size=0.15, count=1}"
+      
+  Shoot:
+    Trigger:
+      Main_Hand: right_click
+    Projectiles_Per_Shot: 1
+    Projectile_Speed: 100
+    Spread:
+      Base_Spread: 0.3
+    Mechanics:
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Leap{speed=-0.09} @Source{offset=~0 0 1}
+    Fully_Automatic_Shots_Per_Second: 18.0
+    Offsets:
+      Vive:
+        Right_Hand: ~0.0 0.105 0.275
+        Left_Hand: ~0.0 0.105 0.275
+      Right_Hand: ~0 0 0
+      Left_Hand: ~0 0 0
+    
+  Projectile:
+    bullet
+      
+  Damage:
+    Base_Damage: 6
+    Armor_Damage: 1
+    Mechanics:
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - Command{command=eco give <source_name> 1, console=true}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=1} @Target{}
+    
+  Reload:
+    Trigger:
+      Main_Hand: drop_item
+    Magazine_Size: 15
+    Reload_Duration: 30
+    Start_Mechanics:
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=5}
+    - Sound{sound=block.wooden_door.open, volume=1, pitch=2, delayBeforePlay=11}
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=17}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=0.5, delayBeforePlay=23}
+    - Sound{sound=block.wooden_door.close, volume=1, pitch=2, delayBeforePlay=29}
+
+  Show_Time:
+    Reload:
+      Action_Bar: "<gray>Reloading <ammo_left>/15 <bar> <time><gray>s"
+      Action_Bar_Cancelled: "<red>Reload Cancelled"
+      Bar:
+        Left_Color: "<gold>"
+        Right_Color: "<gray>"
+        Left_Symbol: "|"
+        Symbol_Amount: 25
+
+  Cosmetics:
+     Third_Person_Pose:
+       Default: BOW
+       Reload: BLOCK
+     Bullet_Zip:
+       Maximum_Distance: 3
+       Sounds:
+       - CustomSound{sound=misc.zip, volume=1, noise=0.1}
+
+
+
+GENOMEEDITOR:
+  Info:
+    Weapon_Info_Display:
+      Action_Bar:
+        Message: <gold>PPSh-41 'Genome Editor' «<ammo_left>/71»<reload>
+    Weapon_Item:
+      Name: <gold>PPSh-41 'Genome Editor'
+      Type: IRON_HORSE_ARMOR
+      Lore:
+      - <gold>SMG
+      Custom_Model_Data: 4
+    Weapon_Get_Mechanics:
+    - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
+    Cancel:
+      Drop_Item: true
+
+  Trail:
+    Distance_Between_Particles: 1.0
+    Hide_Trail_For: 0.5
+    Particle_Chooser: LOOP
+    Particles:
+      -  "Particle{particle=DUST_COLOR_TRANSITION, color=#FFFF00, fadeColor=#FF0000, repeatAmount=1, repeatInterval=1, alwaysShow=true, size=0.15, count=1}"
+      
+  Shoot:
+    Trigger:
+      Main_Hand: right_click
+    Projectiles_Per_Shot: 1
+    Projectile_Speed: 184
+    Spread:
+      Base_Spread: 0.2
+    Mechanics:
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Leap{speed=-0.029} @Source{offset=~0 0 1}
+    Fully_Automatic_Shots_Per_Second: 15.0
+    Offsets:
+      Vive:
+        Right_Hand: ~0.0 0.105 0.275
+        Left_Hand: ~0.0 0.105 0.275
+      Right_Hand: ~0 0 0
+      Left_Hand: ~0 0 0
+    
+  Projectile:
+    bullet
+      
+  Damage:
+    Base_Damage: 4
+    Armor_Damage: 1
+    Mechanics:
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - Command{command=eco give <source_name> 1, console=true}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=1} @Target{}
+    
+  Reload:
+    Trigger:
+      Main_Hand: drop_item
+    Magazine_Size: 71
+    Reload_Duration: 49
+    Start_Mechanics:
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=9}
+    - Sound{sound=block.wooden_door.open, volume=1, pitch=2, delayBeforePlay=19}
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=28}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=0.5, delayBeforePlay=38}
+    - Sound{sound=block.wooden_door.close, volume=1, pitch=2, delayBeforePlay=48}
+
+  Show_Time:
+    Reload:
+      Action_Bar: "<gray>Reloading <ammo_left>/71 <bar> <time><gray>s"
+      Action_Bar_Cancelled: "<red>Reload Cancelled"
+      Bar:
+        Left_Color: "<gold>"
+        Right_Color: "<gray>"
+        Left_Symbol: "|"
+        Symbol_Amount: 25
+
+  Cosmetics:
+     Third_Person_Pose:
+       Default: BOW
+       Reload: BLOCK
+     Bullet_Zip:
+       Maximum_Distance: 3
+       Sounds:
+       - CustomSound{sound=misc.zip, volume=1, noise=0.1}
+
+
+
+BIANCHIFA6:
+  Info:
+    Weapon_Info_Display:
+      Action_Bar:
+        Message: <gold>Bianchi FA-6 «<ammo_left>/150»<reload>
+    Weapon_Item:
+      Name: <gold>Bianchi FA-6
+      Type: IRON_HORSE_ARMOR
+      Lore:
+      - <gold>LMG
+      Custom_Model_Data: 8
+    Weapon_Get_Mechanics:
+    - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
+    Cancel:
+      Drop_Item: true
+
+  Trail:
+    Distance_Between_Particles: 1.0
+    Hide_Trail_For: 0.5
+    Particle_Chooser: LOOP
+    Particles:
+      -  "Particle{particle=DUST_COLOR_TRANSITION, color=#FFFF00, fadeColor=#FF0000, repeatAmount=1, repeatInterval=1, alwaysShow=true, size=0.15, count=1}"
+      
+  Shoot:
+    Trigger:
+      Main_Hand: right_click
+    Projectiles_Per_Shot: 1
+    Projectile_Speed: 177
+    Spread:
+      Base_Spread: 1.43
+    Mechanics:
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Leap{speed=-0.13} @Source{offset=~0 0 1}
+    Fully_Automatic_Shots_Per_Second: 15.0
+    Offsets:
+      Vive:
+        Right_Hand: ~0.0 0.115 0.4
+        Left_Hand: ~0.0 0.115 0.4
+      Right_Hand: ~0 0 0
+      Left_Hand: ~0 0 0
+    
+  Projectile:
+    bullet
+      
+  Damage:
+    Base_Damage: 3
+    Armor_Damage: 1
+    Head:
+      Bonus_Damage: 2
+      Mechanics:
+      - CustomSound{sound=misc.cs_hit, volume=1}
+    Mechanics:
+    - Command{command=eco give <source_name> 1, console=true}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=1} @Target{}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    
+  Reload:
+    Trigger:
+      Main_Hand: drop_item
+    Magazine_Size: 150
+    Reload_Duration: 106
+    Start_Mechanics:
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=21}
+    - Sound{sound=block.wooden_door.open, volume=1, pitch=2, delayBeforePlay=42}
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=63}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=0.5, delayBeforePlay=84}
+    - Sound{sound=block.wooden_door.close, volume=1, pitch=2, delayBeforePlay=105}
+
+  Show_Time:
+    Reload:
+      Action_Bar: "<gray>Reloading <ammo_left>/150 <bar> <time><gray>s"
+      Action_Bar_Cancelled: "<red>Reload Cancelled"
+      Bar:
+        Left_Color: "<gold>"
+        Right_Color: "<gray>"
+        Left_Symbol: "|"
+        Symbol_Amount: 25
+
+  Cosmetics:
+     Third_Person_Pose:
+       Default: BOW
+       Reload: BLOCK
+     Bullet_Zip:
+       Maximum_Distance: 3
+       Sounds:
+       - CustomSound{sound=misc.zip, volume=1, noise=0.1}
+
+
+
+HLX4:
+  Info:
+    Weapon_Info_Display:
+      Action_Bar:
+        Message: <gold>HLX 4 «<ammo_left>/36»<reload>
+    Weapon_Item:
+      Name: <gold>HLX 4
+      Type: IRON_HORSE_ARMOR
+      Lore:
+      - <gold>SMG
+      Custom_Model_Data: 4
+    Weapon_Get_Mechanics:
+    - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
+    Cancel:
+      Drop_Item: true
+
+  Trail:
+    Distance_Between_Particles: 1.0
+    Hide_Trail_For: 0.5
+    Particle_Chooser: LOOP
+    Particles:
+      -  "Particle{particle=DUST_COLOR_TRANSITION, color=#FFFF00, fadeColor=#FF0000, repeatAmount=1, repeatInterval=1, alwaysShow=true, size=0.15, count=1}"
+
+  Shoot:
+    Spread:
+      Base_Spread: 0.165
+    Trigger:
+      Main_Hand: right_click
+    Projectiles_Per_Shot: 1
+    Projectile_Speed: 110
+    Mechanics:
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=0.5, pitch=2}
+    - Sound{sound=entity.iron_golem.hurt, volume=0.5, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=0.5, pitch=2}
+    - Leap{speed=-0.068} @Source{offset=~0 0 1}
+    Fully_Automatic_Shots_Per_Second: 17
+    Offsets:
+      Vive:
+        Right_Hand: ~0.0 0.105 0.275
+        Left_Hand: ~0.0 0.105 0.275
+      Right_Hand: ~0 0 0
+      Left_Hand: ~0 0 0
+    
+  Projectile:
+    an94bullet
+      
+  Damage:
+    Base_Damage: 3
+    Armor_Damage: 1
+    Mechanics:
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - Command{command=eco give <source_name> 1, console=true}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=1} @Target{}
+    
+  Reload:
+    Trigger:
+      Main_Hand: drop_item
+    Magazine_Size: 36
+    Reload_Duration: 46
+    Start_Mechanics:
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=9}
+    - Sound{sound=block.wooden_door.open, volume=1, pitch=2, delayBeforePlay=18}
+    - Sound{sound=item.flintandsteel.use, volume=1, pitch=1, delayBeforePlay=27}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=0.5, delayBeforePlay=36}
+    - Sound{sound=block.wooden_door.close, volume=1, pitch=2, delayBeforePlay=45}
+
+  Show_Time:
+    Reload:
+      Action_Bar: "<gray>Reloading <ammo_left>/36 <bar> <time><gray>s"
+      Action_Bar_Cancelled: "<red>Reload Cancelled"
+      Bar:
+        Left_Color: "<gold>"
+        Right_Color: "<gray>"
+        Left_Symbol: "|"
+        Symbol_Amount: 25
+
+  Cosmetics:
+     Third_Person_Pose:
+       Default: BOW
+       Reload: BLOCK
+     Bullet_Zip:
+       Maximum_Distance: 3
+       Sounds:
+       - CustomSound{sound=misc.zip, volume=1, noise=0.1}
+
+
+
+MORTARROUND:
+  Info:
+    Weapon_Info_Display:
+      Action_Bar:
+        Message: <gold>Mortar Round
+    Weapon_Item:
+      Name: <gold>Mortar Round
+      Type: iron_nugget
+      Custom_Model_Data: 3
+      Max_Stack_Size: 99
+      Lore:
+      - <gold>Grenade
+    Weapon_Get_Mechanics:
+    - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
+    Cancel:
+      Drop_Item: true
+
+  Shoot:
+    Trigger:
+      Main_Hand: right_click
+      Off_Hand: left_click
+      Dual_Wield:
+        Main_Hand: right_click
+        Off_Hand: left_click
+    Projectiles_Per_Shot: 1
+    Consume_Item_On_Shoot: true
+    Projectile_Speed: 25
+    Delay_Between_Shots: 7
+    Mechanics:
+    - Sound{sound=entity.arrow.shoot, volume=2, pitch=0.5}
+    
+  Projectile:
+    Projectile_Settings:
+      Type: DROPPED_ITEM
+      Gravity: 14
+      Projectile_Item_Or_Block:
+        Type: iron_nugget
+        Custom_Model_Data: 3
+        
+  Damage:
+    Base_Damage: 1
+    Base_Explosion_Damage: 90
+    Mechanics:
+    - Command{command=eco give <source_name> 1, console=true}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=1} @Target{}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+      
+  Explosion:
+    Knockback_Multiplier: 9.0
+    Detonation:
+      Impact_When:
+        Entity: true
+        Block: true
+    Explosion_Exposure: OPTIMIZED
+    Explosion_Shape: DEFAULT
+    Explosion_Type_Data:
+        Yield: 6.0
+        Rays: 16
+    Block_Damage:
+      Spawn_Falling_Block_Chance: 0
+      Default_Mode: BREAK
+      Blocks:
+        - "$WATER cancel"  # stationary_water and moving_water
+        - "$LAVA cancel"  # stationary_lava and moving_lava
+        - "$BEDROCK cancel"
+    Regeneration:
+      Ticks_Before_Start: 120
+      Max_Blocks_Per_Update: 5
+      Ticks_Between_Updates: 4
+    Mechanics:
+      - Sound{sound=entity.generic.explode, volume=3}
