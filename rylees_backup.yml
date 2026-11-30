@@ -26646,7 +26646,7 @@ MORTARROUND:
     Weapon_Item:
       Name: <gold>Mortar Round
       Type: iron_nugget
-      Custom_Model_Data: 3
+      Custom_Model_Data: 15
       Max_Stack_Size: 99
       Lore:
       - <gold>Grenade
