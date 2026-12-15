@@ -1996,7 +1996,6 @@ STERLINGL2A3:
     - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
     Cancel:
       Drop_Item: true
-      Break_Blocks: true
 
   Trail:
     Distance_Between_Particles: 1
@@ -2012,12 +2011,12 @@ STERLINGL2A3:
       Main_Hand: right_click
     Projectiles_Per_Shot: 1
     Projectile_Speed: 70
-    Fully_Automatic_Shots_Per_Second: 9
     Mechanics:
-    - Sound{sound=entity.zombie.attack_wooden_door, volume=0.5, pitch=2}
-    - Sound{sound=entity.iron_golem.hurt, volume=0.5, pitch=2}
-    - Sound{sound=entity.skeleton.hurt, volume=0.5, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
     - Leap{speed=-0.1} @Source{offset=~0 0 1}
+    Fully_Automatic_Shots_Per_Second: 9
     Offsets:
       Vive:
         Right_Hand: ~0.0 0.105 0.275
@@ -3541,7 +3540,6 @@ LachmannShroud:
     - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
     Cancel:
       Drop_Item: true
-      Break_Blocks: true
 
   Trail:
     Distance_Between_Particles: 1
@@ -3559,9 +3557,9 @@ LachmannShroud:
     Projectiles_Per_Shot: 1
     Projectile_Speed: 85
     Mechanics:
-    - Sound{sound=entity.zombie.attack_wooden_door, volume=0.5, pitch=2}
-    - Sound{sound=entity.iron_golem.hurt, volume=0.5, pitch=2}
-    - Sound{sound=entity.skeleton.hurt, volume=0.5, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
     - Leap{speed=-0.08} @Source{offset=~0 0 1}
     Burst:
       Shots_Per_Burst: 3
@@ -3721,7 +3719,6 @@ Kogot7:
     - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
     Cancel:
       Drop_Item: true
-      Break_Blocks: true
 
   Trail:
     Distance_Between_Particles: 1
@@ -3737,12 +3734,12 @@ Kogot7:
       Main_Hand: right_click
     Projectiles_Per_Shot: 1
     Projectile_Speed: 95
-    Fully_Automatic_Shots_Per_Second: 16
     Mechanics:
-    - Sound{sound=entity.zombie.attack_wooden_door, volume=0.5, pitch=2}
-    - Sound{sound=entity.iron_golem.hurt, volume=0.5, pitch=2}
-    - Sound{sound=entity.skeleton.hurt, volume=0.5, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
     - Leap{speed=-0.09} @Source{offset=~0 0 1}
+    Fully_Automatic_Shots_Per_Second: 16
     Offsets:
       Vive:
         Right_Hand: ~0.0 0.105 0.275
@@ -4431,7 +4428,6 @@ PUNCHDRUNK:
     - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
     Cancel:
       Drop_Item: true
-      Break_Blocks: true
 
   Trail:
     Distance_Between_Particles: 1
@@ -4447,12 +4443,12 @@ PUNCHDRUNK:
       Main_Hand: right_click
     Projectiles_Per_Shot: 1
     Projectile_Speed: 95
-    Fully_Automatic_Shots_Per_Second: 16
     Mechanics:
-    - Sound{sound=entity.zombie.attack_wooden_door, volume=0.5, pitch=2}
-    - Sound{sound=entity.iron_golem.hurt, volume=0.5, pitch=2}
-    - Sound{sound=entity.skeleton.hurt, volume=0.5, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
     - Leap{speed=-0.075} @Source{offset=~0 0 1}
+    Fully_Automatic_Shots_Per_Second: 16
     Offsets:
       Vive:
         Right_Hand: ~0.0 0.105 0.275
@@ -6223,7 +6219,6 @@ SWINDLER:
     - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
     Cancel:
       Drop_Item: true
-      Break_Blocks: true
 
   Trail:
     Distance_Between_Particles: 1.0
@@ -6239,12 +6234,12 @@ SWINDLER:
       Main_Hand: right_click
     Projectiles_Per_Shot: 1
     Projectile_Speed: 85
-    Fully_Automatic_Shots_Per_Second: 19
     Mechanics:
-    - Sound{sound=entity.zombie.attack_wooden_door, volume=0.5, pitch=2}
-    - Sound{sound=entity.iron_golem.hurt, volume=0.5, pitch=2}
-    - Sound{sound=entity.skeleton.hurt, volume=0.5, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
     - Leap{speed=-0.074} @Source{offset=~0 0 1}
+    Fully_Automatic_Shots_Per_Second: 19
     Offsets:
       Vive:
         Right_Hand: ~0.0 0.105 0.275
@@ -8930,7 +8925,6 @@ HUAYCHIVO:
     - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
     Cancel:
       Drop_Item: true
-      Break_Blocks: true
 
   Trail:
     Distance_Between_Particles: 1.0
@@ -8946,12 +8940,12 @@ HUAYCHIVO:
       Main_Hand: right_click
     Projectiles_Per_Shot: 1
     Projectile_Speed: 85
-    Fully_Automatic_Shots_Per_Second: 12
     Mechanics:
-    - Sound{sound=entity.zombie.attack_wooden_door, volume=0.5, pitch=2}
-    - Sound{sound=entity.iron_golem.hurt, volume=0.5, pitch=2}
-    - Sound{sound=entity.skeleton.hurt, volume=0.5, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
     - Leap{speed=-0.15} @Source{offset=~0 0 1}
+    Fully_Automatic_Shots_Per_Second: 12
     Offsets:
       Vive:
         Right_Hand: ~0.0 0.105 0.275
@@ -9483,7 +9477,6 @@ MELTINGPOINT:
     - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
     Cancel:
       Drop_Item: true
-      Break_Blocks: true
 
   Trail:
     Distance_Between_Particles: 1.0
@@ -9499,12 +9492,12 @@ MELTINGPOINT:
       Main_Hand: right_click
     Projectiles_Per_Shot: 1
     Projectile_Speed: 135
-    Fully_Automatic_Shots_Per_Second: 11
     Mechanics:
-    - Sound{sound=entity.zombie.attack_wooden_door, volume=0.5, pitch=2}
-    - Sound{sound=entity.iron_golem.hurt, volume=0.5, pitch=2}
-    - Sound{sound=entity.skeleton.hurt, volume=0.5, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
     - Leap{speed=-0.106} @Source{offset=~0 0 1}
+    Fully_Automatic_Shots_Per_Second: 11
     Offsets:
       Vive:
         Right_Hand: ~0.0 0.105 0.275
@@ -12612,7 +12605,6 @@ ZB47:
     - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
     Cancel:
       Drop_Item: true
-      Break_Blocks: true
 
   Trail:
     Distance_Between_Particles: 1.0
@@ -12628,12 +12620,12 @@ ZB47:
       Main_Hand: right_click
     Projectiles_Per_Shot: 1
     Projectile_Speed: 110
-    Fully_Automatic_Shots_Per_Second: 10
     Mechanics:
-    - Sound{sound=entity.zombie.attack_wooden_door, volume=0.5, pitch=2}
-    - Sound{sound=entity.iron_golem.hurt, volume=0.5, pitch=2}
-    - Sound{sound=entity.skeleton.hurt, volume=0.5, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
     - Leap{speed=-0.1} @Source{offset=~0 0 1}
+    Fully_Automatic_Shots_Per_Second: 10
     Offsets:
       Vive:
         Right_Hand: ~0.0 0.105 0.275
@@ -13379,7 +13371,6 @@ AutomaticoM1918:
     - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
     Cancel:
       Drop_Item: true
-      Break_Blocks: true
 
   Trail:
     Distance_Between_Particles: 1
@@ -13396,9 +13387,9 @@ AutomaticoM1918:
     Projectiles_Per_Shot: 1
     Projectile_Speed: 110
     Mechanics:
-    - Sound{sound=entity.zombie.attack_wooden_door, volume=0.5, pitch=2}
-    - Sound{sound=entity.iron_golem.hurt, volume=0.5, pitch=2}
-    - Sound{sound=entity.skeleton.hurt, volume=0.5, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
     - Leap{speed=-0.13} @Source{offset=~0 0 1}
     Fully_Automatic_Shots_Per_Second: 15
     Offsets:
@@ -16740,7 +16731,6 @@ Uzi:
     - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
     Cancel:
       Drop_Item: true
-      Break_Blocks: true
 
   Trail:
     Distance_Between_Particles: 1.0
@@ -16757,9 +16747,9 @@ Uzi:
     Projectiles_Per_Shot: 1
     Projectile_Speed: 150
     Mechanics:
-    - Sound{sound=entity.zombie.attack_wooden_door, volume=0.5, pitch=2}
-    - Sound{sound=entity.iron_golem.hurt, volume=0.5, pitch=2}
-    - Sound{sound=entity.skeleton.hurt, volume=0.5, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
     - Leap{speed=-0.13} @Source{offset=~0 0 1}
     Fully_Automatic_Shots_Per_Second: 10
     Offsets:
@@ -17305,7 +17295,6 @@ ISONZO:
     - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
     Cancel:
       Drop_Item: true
-      Break_Blocks: true
 
   Trail:
     Distance_Between_Particles: 1
@@ -17322,9 +17311,9 @@ ISONZO:
     Projectiles_Per_Shot: 1
     Projectile_Speed: 110
     Mechanics:
-    - Sound{sound=entity.zombie.attack_wooden_door, volume=0.5, pitch=2}
-    - Sound{sound=entity.iron_golem.hurt, volume=0.5, pitch=2}
-    - Sound{sound=entity.skeleton.hurt, volume=0.5, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
     - Leap{speed=-0.065} @Source{offset=~0 0 1}
     Fully_Automatic_Shots_Per_Second: 15
     Offsets:
@@ -17394,7 +17383,6 @@ MONTECISMONE:
     - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
     Cancel:
       Drop_Item: true
-      Break_Blocks: true
 
   Trail:
     Distance_Between_Particles: 1
@@ -17411,9 +17399,9 @@ MONTECISMONE:
     Projectiles_Per_Shot: 1
     Projectile_Speed: 120
     Mechanics:
-    - Sound{sound=entity.zombie.attack_wooden_door, volume=0.5, pitch=2}
-    - Sound{sound=entity.iron_golem.hurt, volume=0.5, pitch=2}
-    - Sound{sound=entity.skeleton.hurt, volume=0.5, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
     - Leap{speed=-0.115} @Source{offset=~0 0 1}
     Fully_Automatic_Shots_Per_Second: 15
     Offsets:
@@ -17691,7 +17679,6 @@ CHRONICUNAPOLOGETIC:
     - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
     Cancel:
       Drop_Item: true
-      Break_Blocks: true
 
   Trail:
     Distance_Between_Particles: 1.0
@@ -18597,7 +18584,6 @@ BOONDOGGLEMK55:
     - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
     Cancel:
       Drop_Item: true
-      Break_Blocks: true
 
   Trail:
     Distance_Between_Particles: 1.0
@@ -18613,12 +18599,12 @@ BOONDOGGLEMK55:
       Main_Hand: right_click
     Projectiles_Per_Shot: 1
     Projectile_Speed: 120
-    Fully_Automatic_Shots_Per_Second: 12
     Mechanics:
-    - Sound{sound=entity.zombie.attack_wooden_door, volume=0.5, pitch=2}
-    - Sound{sound=entity.iron_golem.hurt, volume=0.5, pitch=2}
-    - Sound{sound=entity.skeleton.hurt, volume=0.5, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
     - Leap{speed=-0.091} @Source{offset=~0 0 1}
+    Fully_Automatic_Shots_Per_Second: 12
     Offsets:
       Vive:
         Right_Hand: ~0.0 0.105 0.275
@@ -19292,7 +19278,6 @@ BASTIDOL:
     - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
     Cancel:
       Drop_Item: true
-      Break_Blocks: true
 
   Trail:
     Distance_Between_Particles: 1.0
@@ -19308,12 +19293,12 @@ BASTIDOL:
       Main_Hand: right_click
     Projectiles_Per_Shot: 1
     Projectile_Speed: 125
-    Fully_Automatic_Shots_Per_Second: 19
     Mechanics:
-    - Sound{sound=entity.zombie.attack_wooden_door, volume=0.5, pitch=2}
-    - Sound{sound=entity.iron_golem.hurt, volume=0.5, pitch=2}
-    - Sound{sound=entity.skeleton.hurt, volume=0.5, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
     - Leap{speed=-0.06} @Source{offset=~0 0 1}
+    Fully_Automatic_Shots_Per_Second: 19
     Offsets:
       Vive:
         Right_Hand: ~0.0 0.105 0.275
@@ -19757,7 +19742,6 @@ SOTENRANKA:
     - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
     Cancel:
       Drop_Item: true
-      Break_Blocks: true
 
   Trail:
     Distance_Between_Particles: 1.0
@@ -19774,9 +19758,9 @@ SOTENRANKA:
     Projectiles_Per_Shot: 1
     Projectile_Speed: 202
     Mechanics:
-    - Sound{sound=entity.zombie.attack_wooden_door, volume=0.5, pitch=2}
-    - Sound{sound=entity.iron_golem.hurt, volume=0.5, pitch=2}
-    - Sound{sound=entity.skeleton.hurt, volume=0.5, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
     - Leap{speed=-0.155} @Source{offset=~0 0 1}
     Fully_Automatic_Shots_Per_Second: 10
     Offsets:
@@ -27116,7 +27100,6 @@ KGP9:
     - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
     Cancel:
       Drop_Item: true
-      Break_Blocks: true
 
   Trail:
     Distance_Between_Particles: 1.0
@@ -27133,9 +27116,9 @@ KGP9:
     Projectiles_Per_Shot: 1
     Projectile_Speed: 115
     Mechanics:
-    - Sound{sound=entity.zombie.attack_wooden_door, volume=0.5, pitch=2}
-    - Sound{sound=entity.iron_golem.hurt, volume=0.5, pitch=2}
-    - Sound{sound=entity.skeleton.hurt, volume=0.5, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
     - Leap{speed=-0.1} @Source{offset=~0 0 1}
     Fully_Automatic_Shots_Per_Second: 15
     Offsets:
@@ -28103,7 +28086,6 @@ TECHNOFYRE:
     - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
     Cancel:
       Drop_Item: true
-      Break_Blocks: true
 
   Trail:
     Distance_Between_Particles: 1.0
@@ -28120,9 +28102,9 @@ TECHNOFYRE:
     Projectiles_Per_Shot: 1
     Projectile_Speed: 142
     Mechanics:
-    - Sound{sound=entity.zombie.attack_wooden_door, volume=0.5, pitch=2}
-    - Sound{sound=entity.iron_golem.hurt, volume=0.5, pitch=2}
-    - Sound{sound=entity.skeleton.hurt, volume=0.5, pitch=2}
+    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
     - Leap{speed=-0.078} @Source{offset=~0 0 1}
     Fully_Automatic_Shots_Per_Second: 10
     Offsets:
