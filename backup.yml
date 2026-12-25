@@ -14384,8 +14384,9 @@ GROZA:
     Projectiles_Per_Shot: 1
     Projectile_Speed: 140.0
     Mechanics:
+    - Sound{sound=entity.iron_golem.hurt, volume=1, pitch=2}
+    - Sound{sound=entity.skeleton.hurt, volume=1, pitch=2}
     - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=2}
-    - Sound{sound=entity.zombie.attack_wooden_door, volume=1, pitch=0.5}
     - Leap{speed=-0.1} @Source{offset=~0 0 1}
     Fully_Automatic_Shots_Per_Second: 10
     Offsets:
