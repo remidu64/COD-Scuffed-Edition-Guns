@@ -28505,3 +28505,76 @@ VAULTTECAPPROVED:
        Maximum_Distance: 3
        Sounds:
        - CustomSound{sound=misc.zip, volume=1, noise=0.1}
+
+
+
+SMOKEGRENADE:
+  Info:
+    Weapon_Info_Display:
+      Action_Bar:
+        Message: <gold>Smoke Grenade
+    Weapon_Item:
+      Name: <gold>Smoke Grenade
+      Type: gray_dye
+      Custom_Model_Data: 4
+      Max_Stack_Size: 99
+      Lore:
+      - <gold>Grenade
+    Weapon_Get_Mechanics:
+    - Sound{sound=entity.bat.takeoff, volume=1, pitch=1}
+    Cancel:
+      Drop_Item: true
+      
+  Shoot:
+    Trigger:
+      Main_Hand: right_click
+      Off_Hand: left_click
+      Dual_Wield:
+        Main_Hand: right_click
+        Off_Hand: left_click
+    Projectiles_Per_Shot: 1
+    Consume_Item_On_Shoot: true
+    Projectile_Speed: 25
+    Delay_Between_Shots: 5
+    Mechanics:
+    - Sound{sound=entity.arrow.shoot, volume=2, pitch=0.5}
+      
+  Damage:
+    Base_Damage: 1
+    Mechanics:
+    - Command{command=eco give <source_name> 1, console=true}
+    - Sound{sound=entity.player.hurt, volume=1, pitch=1} @Target{}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    - CustomSound{sound=misc.hitmarker, volume=1}
+    
+  Projectile:
+    Projectile_Settings:
+      Type: DROPPED_ITEM
+      Gravity: 7
+      Projectile_Item_Or_Block:
+        Type: gray_dye
+        Custom_Model_Data: 4
+    Bouncy:
+      Maximum_Bounce_Amount: -1
+      Blocks:
+        Allow_Any: true
+        Default_Speed_Multiplier: 0.3
+      Entities:
+        Allow_Any: true
+        Default_Speed_Multiplier: 0.15
+    
+  Explosion:
+    Knockback_Multiplier: 0.0
+    Detonation:
+      Delay_After_Impact: 10
+      Impact_When:
+        Entity: true
+        Block: true
+    Explosion_Exposure: VOID
+    Explosion_Shape: SPHERE
+    Explosion_Type_Data:
+        Radius: 0.1
+    Mechanics:
+    - Sound{sound=block.fire.extinguish, volume=2, pitch=0.5} @Target{}
+    - Particle{particle=CAMPFIRE_SIGNAL_SMOKE, noise=1.5 1.5 1.5, count=50, repeatAmount=200, repeatInterval=1} @Target{}
+    - Particle{particle=CLOUD, noise=1.5 1.5 1.5, count=10, repeatAmount=400, repeatInterval=1} @Target{}

@@ -1535,6 +1535,11 @@ STIM:
     - Potion{potion=SPEED, level=3, time=80, particles=HIDE} @Source{}
     - Potion{potion=REGENERATION, level=256, time=20, particles=HIDE} @Source{}
     - Potion{potion=RESISTANCE, level=1, time=60, particles=HIDE} @Source{}
+
+  Projectile:
+    Projectile_Settings:
+      Type: ARROW
+      Maximum_Alive_Ticks: 1
       
   Damage:
     Base_Damage: 0
