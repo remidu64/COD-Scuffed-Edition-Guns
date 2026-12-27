@@ -9322,7 +9322,7 @@ HAUER77:
     Trigger:
       Main_Hand: right_click
     Delay_Between_Shots: 18
-    Projectiles_Per_Shot: 7
+    Projectiles_Per_Shot: 8
     Projectile_Speed: 70.0
     Spread:
       Base_Spread: 3.5
@@ -9343,7 +9343,7 @@ HAUER77:
     bullet
       
   Damage:
-    Base_Damage: 16
+    Base_Damage: 12
     Armor_Damage: 1
     Mechanics:
     - CustomSound{sound=misc.hitmarker, volume=1}
@@ -14713,7 +14713,7 @@ GildedRose:
     Trigger:
       Main_Hand: right_click
     Delay_Between_Shots: 18
-    Projectiles_Per_Shot: 6
+    Projectiles_Per_Shot: 8
     Projectile_Speed: 70.0
     Spread:
       Base_Spread: 3
@@ -14734,7 +14734,7 @@ GildedRose:
     bullet
       
   Damage:
-    Base_Damage: 14
+    Base_Damage: 10
     Armor_Damage: 1
     Mechanics:
     - CustomSound{sound=misc.hitmarker, volume=1}
